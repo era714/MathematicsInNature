@@ -1,17 +1,17 @@
 :root{
-      --bg:#0f2411; /* deep navy */
-      --card:#0b1220;
-      --accent:#186522;
-      --glass: rgba(255,255,255,0.04);
-      --muted: #63a27a;
+      --bg:#F8FFF8; /* deep navy */
+      --card:#acddad;
+      --accent:#84c787;
+      --glass: #2E2E2E;
+      --muted: #333;
       --radius: 12px;
     }
     *{box-sizing:border-box}
     body{
       margin:0;
       font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-      background:linear-gradient(100deg, rgba(7, 35, 13, 0.992), rgb(22, 99, 12)); /* deep navy */
-      color:#e6eef8;
+      /* background:linear-gradient(100deg, rgba(46, 146, 68, 0.992), rgb(22, 99, 12));  */
+      color:#323539;
       -webkit-font-smoothing:antialiased;
       -moz-osx-font-smoothing:grayscale;
       padding:40px;
@@ -36,7 +36,7 @@
     }
 
     .card{
-      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      background:linear-gradient(180deg, rgba(165, 29, 29, 0.02), rgba(185, 88, 88, 0.01));
       border-radius:var(--radius);
       padding:16px;
       border:1px solid rgba(255,255,255,0.04);
@@ -50,25 +50,30 @@
     }
     .card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(2,6,23,0.7)}
 
-    .thumb{
+    /* .thumb{
       height:72px;
       border-radius:10px;
-      background:linear-gradient(135deg,var(--accent),#60a5fa);
+      background:linear-gradient(135deg,var(--accent),#7caae2);
       display:flex;align-items:center;justify-content:center;font-weight:600;color:#07212a
-    }
+    } */
 
     .card h3{margin:0;font-size:1.05rem}
     .card p{margin:0;color:var(--muted);font-size:0.92rem}
 
     /* modal */
     .overlay{
-      position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;z-index:60;padding:20px;
+      position:fixed;inset:0;background:rgba(254, 254, 254, 0.6);display:none;align-items:center;justify-content:center;z-index:60;padding:20px;
     }
     .overlay.active{display:flex}
     .modal{
-      width:100%;max-width:720px;background:linear-gradient(180deg,#07102a,#071226);
+      width:100%;max-width:720px;background:#F8FFF8;
       border-radius:18px;padding:20px;border:1px solid rgba(255,255,255,0.05);
       box-shadow:0 20px 60px rgba(2,6,23,0.75);transform:translateY(18px) scale(.98);opacity:0;transition:all .22s cubic-bezier(.2,.9,.3,1);
+    }
+    image{
+      display: flex;
+
+
     }
     .overlay.active .modal{transform:none;opacity:1}
 
